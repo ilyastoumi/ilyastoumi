@@ -1,4 +1,4 @@
-# ILYAS-TOUMI
+# ilyastoumi
 # Hi, I'm Ilyas 👋
 
 Multi-platform application development student, building toward a career as a full-stack developer in Germany.
