@@ -12,5 +12,4 @@ Multi-platform application development student, building toward a career as a fu
 - 🥉 3rd place, mobile development, African Olympiad
 
 ## Projects
-- [GestionBanque](https://github.com/ilyastoumi/GestionBanque): Educational OOP banking system in C#
-- [TestASP.NET](https://github.com/ilyastoumi/TestASP.NET): Educational ASP.NET Core project
+
