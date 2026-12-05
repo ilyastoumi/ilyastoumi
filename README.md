@@ -12,4 +12,4 @@ Multi-platform application development student, building toward a career as a fu
 - 🥉 3rd place, mobile development, African Olympiad
 
 ## Projects
-
+- [BiblioApp](https://github.com/ilyastoumi/BiblioApp) - ASP.NET Core MVC library catalog web application
